@@ -4,8 +4,6 @@ import Recommendations from './recommendations'
 import Skeleton from './skeleton'
 import PlayerLoader from '../components/PlayerLoader'
 
-export const dynamic = 'force-dynamic'
-
 export default function Dashboard() {
   return (
     <main className="mx-auto max-w-4xl space-y-8 bg-netflix-black p-6 text-white">
