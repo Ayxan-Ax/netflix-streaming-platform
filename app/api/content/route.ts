@@ -7,6 +7,8 @@ const catalog: Record<string, {region: string, title: string[]}> = {
     DEFAULT : { region: "DEFAULT", title: ["The Queen's Gambit", "Bridgerton", "Lupin"] }
 }
 
+const start = performance.now()
+
 export async function GET(req: Request) {
   try {
     const url = new URL(req.url)

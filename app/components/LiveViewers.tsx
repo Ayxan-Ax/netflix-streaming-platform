@@ -44,7 +44,6 @@ export default function LiveViewers() {
 
   return (
     <section>
-      <h2 className="mb-3 text-2xl font-bold text-netflix-red">Live</h2>
       <p className="mb-2 text-sm text-zinc-400">Status: {status}</p>
       <p className="mb-3 text-xl">Watching now: {count ?? '...'}</p>
       <ul className="space-y-1">
